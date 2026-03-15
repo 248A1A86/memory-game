@@ -1,0 +1,44 @@
+body{
+    background-color: #ff8fb1;
+    font-family: arial;
+    text-align: center;
+}
+
+h1{
+    color: #8b004d;
+    margin-top: 20px;
+
+}
+
+.game-board{
+    width: 420px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4,100px);
+    grid-gap: 15px;
+    margin-top: 40px;
+}
+
+.card{
+    width: 100px;
+    height: 100px;
+    background: white;
+    border-radius: 10px;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.card.flipped{
+    background: #fff0f5;
+}
+
+.score-board{
+    font-size:20px;
+    margin-top:10px;
+    color:#5c0033;
+    font-weight:bold;
+}
